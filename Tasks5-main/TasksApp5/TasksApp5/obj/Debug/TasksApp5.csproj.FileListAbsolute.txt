@@ -1,0 +1,9 @@
+C:\Users\snooc\source\repos\TasksApp5\TasksApp5\bin\Debug\TasksApp5.exe.config
+C:\Users\snooc\source\repos\TasksApp5\TasksApp5\bin\Debug\TasksApp5.exe
+C:\Users\snooc\source\repos\TasksApp5\TasksApp5\bin\Debug\TasksApp5.pdb
+C:\Users\snooc\source\repos\TasksApp5\TasksApp5\obj\Debug\TasksApp5.csproj.AssemblyReference.cache
+C:\Users\snooc\source\repos\TasksApp5\TasksApp5\obj\Debug\TasksApp5.Properties.Resources.resources
+C:\Users\snooc\source\repos\TasksApp5\TasksApp5\obj\Debug\TasksApp5.csproj.GenerateResource.cache
+C:\Users\snooc\source\repos\TasksApp5\TasksApp5\obj\Debug\TasksApp5.csproj.CoreCompileInputs.cache
+C:\Users\snooc\source\repos\TasksApp5\TasksApp5\obj\Debug\TasksApp5.exe
+C:\Users\snooc\source\repos\TasksApp5\TasksApp5\obj\Debug\TasksApp5.pdb
